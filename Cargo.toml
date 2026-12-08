@@ -1,0 +1,17 @@
+[package]
+name = "smart402"
+version = "0.1.0"
+edition = "2021"
+description = "Smart402 — Solana smart-money tracker for agents (x402, Rust/axum): curated profitable-wallet feed, wallet PnL + score, token smart-money view. USDC settlement on Base, Solana and Polygon."
+
+[dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "process", "io-util", "time", "sync"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+k256 = { version = "0.13", features = ["ecdsa"] }
+sha3 = "0.10"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+
+[profile.release]
+opt-level = 3

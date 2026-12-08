@@ -1,0 +1,587 @@
+{
+ "generated_at": "2026-12-06T13:21:29Z",
+ "generated_at_unix": 1796563289,
+ "window_days": 1926,
+ "method_version": "1.0",
+ "pnl_floor_sol_applied": 2.0,
+ "pnl_floor_relaxed": false,
+ "sol_price_usd": 60.069,
+ "wallets": [
+  {
+   "address": "oQoBoS3xGn2UhS9ZAm2cfvvBi2wHYzP4peXQZsE43pG",
+   "realized_pnl_sol": 590.058007,
+   "realized_pnl_usd": 35444.19,
+   "win_rate": 0.7333,
+   "round_trips": 15,
+   "swaps": 355,
+   "buy_count": 144,
+   "sell_count": 100,
+   "top_tokens": [
+    "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+    "GtDZKAqvMZMnti46ZewMiXCa4oXF4bZxwQPoKzXPFxZn",
+    "Ew8KqgSitYucieR5KnSAL2SUFspcwA8AgSuZ5xWspump"
+   ],
+   "last_active_unix": 1796508515
+  },
+  {
+   "address": "CBs4KfFLKzQ5y8H7mbifcUDrpJCXxRb8e2H6SPRtqEmY",
+   "realized_pnl_sol": 163.364066,
+   "realized_pnl_usd": 9813.12,
+   "win_rate": 0.6667,
+   "round_trips": 12,
+   "swaps": 432,
+   "buy_count": 209,
+   "sell_count": 38,
+   "top_tokens": [
+    "E8UXwqhNiiMwVRRV4F81rUBUYXNUd4bA78ZxpQxZpump",
+    "4Cnk9EPnW5ixfLZatCPJjDB1PUtcRpVVgTQukm9epump",
+    "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr"
+   ],
+   "last_active_unix": 1796489547
+  },
+  {
+   "address": "2rGVzLQMKogtzUhmaWhyvHDfgXc6n2gjgHChE2GxQx2B",
+   "realized_pnl_sol": 145.281361,
+   "realized_pnl_usd": 8726.91,
+   "win_rate": 0.6727,
+   "round_trips": 55,
+   "swaps": 432,
+   "buy_count": 210,
+   "sell_count": 217,
+   "top_tokens": [
+    "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+    "DTJPXRFC9TX2NhWqBswZcQ3DsJP3bYDHnGCiiy87pump",
+    "BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump"
+   ],
+   "last_active_unix": 1796539311
+  },
+  {
+   "address": "32PwzbazNHCWN4CSrYAwuyLbkVajSDaRQCVPXmotMV8s",
+   "realized_pnl_sol": 139.847136,
+   "realized_pnl_usd": 8400.48,
+   "win_rate": 0.6129,
+   "round_trips": 62,
+   "swaps": 450,
+   "buy_count": 268,
+   "sell_count": 96,
+   "top_tokens": [
+    "7vSG4GX8qz5V36noSde5Z9xV8xAXAGqivDyaNytPVDJf",
+    "8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS",
+    "7ioeSgzfSKHMnpgfPpgRFsekMBGiu9oi6t6GeqYtNbbh"
+   ],
+   "last_active_unix": 1796537854
+  },
+  {
+   "address": "Bmg9iyyDMeSuNvfZXDFR72MTAEYUuGs44nHQdncpu2F1",
+   "realized_pnl_sol": 139.002705,
+   "realized_pnl_usd": 8349.75,
+   "win_rate": 0.6699,
+   "round_trips": 103,
+   "swaps": 450,
+   "buy_count": 240,
+   "sell_count": 207,
+   "top_tokens": [
+    "EcSuqnqTQXcsEfZhNTAz2zW6wLGU75SUErev9AGkDaNz",
+    "DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ",
+    "3E7nd9oom8Wdvc6jdHWRSLhpZ6kymd8oYXT5zaU2pump"
+   ],
+   "last_active_unix": 1795445192
+  },
+  {
+   "address": "H5kXRsjZyJhXokQ4BbbMrkdUPKq2AmUiLU6B2Ve87VfJ",
+   "realized_pnl_sol": 131.020995,
+   "realized_pnl_usd": 7870.3,
+   "win_rate": 0.9545,
+   "round_trips": 22,
+   "swaps": 80,
+   "buy_count": 49,
+   "sell_count": 31,
+   "top_tokens": [
+    "2oQNkePakuPbHzrVVkQ875WHeewLHCd2cAwfwiLQbonk",
+    "CDBdbNqmrLu1PcgjrFG52yxg71QnFhBZcUE6PSFdbonk",
+    "GdZ9rwHyKcriLdbSzhtEFLe5MLs7Vk6AY1aE5ei7nsmP"
+   ],
+   "last_active_unix": 1794635931
+  },
+  {
+   "address": "6pQY6GNAfveuiiZSLd62JdQmtCXAGe4vJ6WV4xEdLTad",
+   "realized_pnl_sol": 120.898011,
+   "realized_pnl_usd": 7262.22,
+   "win_rate": 0.6,
+   "round_trips": 130,
+   "swaps": 413,
+   "buy_count": 156,
+   "sell_count": 207,
+   "top_tokens": [
+    "D25bi7oHQjqkVrzbfuM6k2gzVNHTSpBLhtakDCzCCDUB",
+    "BCNT4t3rv5Hva8RnUtJUJLnxzeFAabcYp8CghC1SmWin",
+    "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2"
+   ],
+   "last_active_unix": 1796560159
+  },
+  {
+   "address": "FRfG5nMXphNWrCzSJzr3WT62EuitqpGfqSztLaXrcLq6",
+   "realized_pnl_sol": 115.641601,
+   "realized_pnl_usd": 6946.48,
+   "win_rate": 0.6724,
+   "round_trips": 116,
+   "swaps": 431,
+   "buy_count": 207,
+   "sell_count": 221,
+   "top_tokens": [
+    "CreiuhfwdWCN5mJbMJtA9bBpYQrQF2tCBuZwSPWfpump",
+    "GdZ9rwHyKcriLdbSzhtEFLe5MLs7Vk6AY1aE5ei7nsmP",
+    "9AwxXyhehSMyoKH54doKGg4fCetxvPGtUPFt77Rpump"
+   ],
+   "last_active_unix": 1796544660
+  },
+  {
+   "address": "8TBFxfyQGJcVNch22B9787f3se1XCZB3RC9Z8TfbZSDP",
+   "realized_pnl_sol": 113.166474,
+   "realized_pnl_usd": 6797.8,
+   "win_rate": 0.6923,
+   "round_trips": 13,
+   "swaps": 262,
+   "buy_count": 298,
+   "sell_count": 15,
+   "top_tokens": [
+    "3c7mmVSyEH8jfZXgxvpLsETtko1Y16DyRJ5XYB4snhGt",
+    "GCjgZ2X4XmSrLX7SVuiAVkA3c1ptXdtWiVQN4u1P9GeR",
+    "HTmQz7My6MehV7bjhJ6jde8nDND1yvsz68d24LP7YgUQ"
+   ],
+   "last_active_unix": 1796488725
+  },
+  {
+   "address": "EqCZBopySjf4R3t8XK7wV6YVdsughNSZnPMaeQBpsJnW",
+   "realized_pnl_sol": 113.105434,
+   "realized_pnl_usd": 6794.13,
+   "win_rate": 0.6957,
+   "round_trips": 138,
+   "swaps": 408,
+   "buy_count": 226,
+   "sell_count": 179,
+   "top_tokens": [
+    "EcSuqnqTQXcsEfZhNTAz2zW6wLGU75SUErev9AGkDaNz",
+    "EkDGB5fbPXiRmDDjxKcC7dFjzvFZj2KT9t7oeyyPx4SX",
+    "8G5ayEsJF4Q7FEWEGeF4jtnUWZBEKCqhySTFQf9Ppump"
+   ],
+   "last_active_unix": 1796207168
+  },
+  {
+   "address": "3Uf81KnSDiNwKj2NC5AARcrkpY6CSwsSa9BT3hfyBBuw",
+   "realized_pnl_sol": 101.811799,
+   "realized_pnl_usd": 6115.73,
+   "win_rate": 0.7333,
+   "round_trips": 15,
+   "swaps": 405,
+   "buy_count": 190,
+   "sell_count": 199,
+   "top_tokens": [
+    "Dnb9dLSXxAarXVexehzeH8W8nFmLMNJSuGoaddZSwtog",
+    "8XtRWb4uAAJFMP4QQhoYYCWR6XXb7ybcCdiqPwz9s5WS",
+    "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg"
+   ],
+   "last_active_unix": 1796426788
+  },
+  {
+   "address": "4enVYAjYLubwYp74b6cn4P82ueQHsnWTTGTwYqEFitgS",
+   "realized_pnl_sol": 97.224926,
+   "realized_pnl_usd": 5840.2,
+   "win_rate": 0.68,
+   "round_trips": 25,
+   "swaps": 427,
+   "buy_count": 105,
+   "sell_count": 232,
+   "top_tokens": [
+    "DNhQZ1CE9qZ2FNrVhsCXwQJ2vZG8ufZkcYakTS5Jpump",
+    "H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS",
+    "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM"
+   ],
+   "last_active_unix": 1796560707
+  },
+  {
+   "address": "Fg7M8mSgtcVQapAkuc3G16qKqUrHBGJfbaJWKbfLE5rx",
+   "realized_pnl_sol": 66.904223,
+   "realized_pnl_usd": 4018.87,
+   "win_rate": 0.7778,
+   "round_trips": 9,
+   "swaps": 179,
+   "buy_count": 22,
+   "sell_count": 142,
+   "top_tokens": [
+    "DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ",
+    "EcSuqnqTQXcsEfZhNTAz2zW6wLGU75SUErev9AGkDaNz",
+    "XC78JjRHnSqaysrHiTrhR8eRngFbvX3rrHyRjWEpump"
+   ],
+   "last_active_unix": 1795460513
+  },
+  {
+   "address": "H9xPgb48Gwm16rVc4rQjVfwmM6xekBUtVm2wsqzZ3uic",
+   "realized_pnl_sol": 66.669152,
+   "realized_pnl_usd": 4004.75,
+   "win_rate": 0.6382,
+   "round_trips": 199,
+   "swaps": 414,
+   "buy_count": 205,
+   "sell_count": 209,
+   "top_tokens": [
+    "GtDZKAqvMZMnti46ZewMiXCa4oXF4bZxwQPoKzXPFxZn",
+    "6vVfbQVRSXcfyQamPqCzcqmA86vCzb2d7B7gmDDqpump",
+    "3DFnwGLJUfxc4eMxDgQwW6oWaeKBrJ1iwA26YjTfpump"
+   ],
+   "last_active_unix": 1796556186
+  },
+  {
+   "address": "ENYeAoitTH7aMNopog5MJurCmGjfSJs9UethP8RknKQk",
+   "realized_pnl_sol": 49.914811,
+   "realized_pnl_usd": 2998.33,
+   "win_rate": 0.6078,
+   "round_trips": 153,
+   "swaps": 450,
+   "buy_count": 265,
+   "sell_count": 182,
+   "top_tokens": [
+    "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
+    "DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV",
+    "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+   ],
+   "last_active_unix": 1796543326
+  },
+  {
+   "address": "2XPbBjssFi5iquipWUHyGaC3NqVc5UocskEocZYK92ES",
+   "realized_pnl_sol": 48.503741,
+   "realized_pnl_usd": 2913.57,
+   "win_rate": 0.6979,
+   "round_trips": 96,
+   "swaps": 422,
+   "buy_count": 251,
+   "sell_count": 163,
+   "top_tokens": [
+    "CbyTNf7UPzvewHh4Zp6umogM2RWahhmGRJWLJnPwpump",
+    "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+    "HCNhQCu5nrmWhSE3mo7fRU9eGiGLmi2fnE8omgLpump"
+   ],
+   "last_active_unix": 1796038695
+  },
+  {
+   "address": "9VL5LaHxAj9irfBDDhikzFRB4qZLu8Xfce3w19rNnNYZ",
+   "realized_pnl_sol": 47.96289,
+   "realized_pnl_usd": 2881.08,
+   "win_rate": 0.6016,
+   "round_trips": 123,
+   "swaps": 410,
+   "buy_count": 237,
+   "sell_count": 156,
+   "top_tokens": [
+    "XSTuo1fV7HHMhs4BYiwtrWSLsMCJNrooH2AssWTYZqP",
+    "9KcrdRf26ZA71VHp3Lc7BgxgT3PVhXnbPXHMmCNREZVc",
+    "4yHhHQM1gEVSVFhMwE1oU93aWRbsKfuhzXMdG6h9moon"
+   ],
+   "last_active_unix": 1796554187
+  },
+  {
+   "address": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa",
+   "realized_pnl_sol": 45.063528,
+   "realized_pnl_usd": 2706.92,
+   "win_rate": 0.6,
+   "round_trips": 5,
+   "swaps": 418,
+   "buy_count": 101,
+   "sell_count": 293,
+   "top_tokens": [
+    "QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
+    "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
+   ],
+   "last_active_unix": 1796561780
+  },
+  {
+   "address": "EEgQs4bs7LYSUq1n63Q23brnc9HQHDozkHe4XqCpCnca",
+   "realized_pnl_sol": 32.622361,
+   "realized_pnl_usd": 1959.59,
+   "win_rate": 0.6,
+   "round_trips": 35,
+   "swaps": 229,
+   "buy_count": 98,
+   "sell_count": 73,
+   "top_tokens": [
+    "dog1viwbb2vWDpER5FrJ4YFG6gq6XuyFohUe9TXN65u",
+    "BCNT4t3rv5Hva8RnUtJUJLnxzeFAabcYp8CghC1SmWin",
+    "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+   ],
+   "last_active_unix": 1796544407
+  },
+  {
+   "address": "tVfxX891Y69S2MXorrr8ytjZT8bQqc7PRToWeTw6qBw",
+   "realized_pnl_sol": 31.570294,
+   "realized_pnl_usd": 1896.4,
+   "win_rate": 0.6429,
+   "round_trips": 14,
+   "swaps": 427,
+   "buy_count": 133,
+   "sell_count": 278,
+   "top_tokens": [
+    "DgXjupqUXCMRzyR98WxKPdhxyLC72MdtMJULu4C3pump",
+    "GfkfESc5A4EkxCGWsymNY4ZfkCDdvtB7ajCybLfYL1Qq",
+    "7ZqzGzTNg5tjK1CHTBdGFHyKjBtXdfvAobuGgdt4pump"
+   ],
+   "last_active_unix": 1796459345
+  },
+  {
+   "address": "TRxDrc58zVhiF4L7usEgAYAMkavWoVcgy97E6xAedes",
+   "realized_pnl_sol": 28.724507,
+   "realized_pnl_usd": 1725.45,
+   "win_rate": 0.8351,
+   "round_trips": 97,
+   "swaps": 309,
+   "buy_count": 112,
+   "sell_count": 120,
+   "top_tokens": [
+    "8PzFWyLpCVEmbZmVJcaRTU5r69XKJx1rd7YGpWvnpump",
+    "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+    "5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump"
+   ],
+   "last_active_unix": 1796524951
+  },
+  {
+   "address": "5xzDQjo8xo9Ln6zz2jMkQy2CzvrBZuzbwfx7Npc4JdvC",
+   "realized_pnl_sol": 28.032283,
+   "realized_pnl_usd": 1683.87,
+   "win_rate": 0.5714,
+   "round_trips": 7,
+   "swaps": 77,
+   "buy_count": 52,
+   "sell_count": 21,
+   "top_tokens": [
+    "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+    "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+    "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+   ],
+   "last_active_unix": 1796522719
+  },
+  {
+   "address": "E7PfCrxRxC2ME9Sfx17JeDo6Lka7UwS69bpf8PEudApF",
+   "realized_pnl_sol": 25.11659,
+   "realized_pnl_usd": 1508.73,
+   "win_rate": 0.8,
+   "round_trips": 5,
+   "swaps": 37,
+   "buy_count": 16,
+   "sell_count": 10,
+   "top_tokens": [
+    "HwJyyniKKDRLXxjRSzyLtpvxzqecqrhrbcSbKRm7STNK",
+    "7vMkPxLwaH26qSZ2CgHhzvrgz9wUWMvT256vbUWfarm",
+    "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump"
+   ],
+   "last_active_unix": 1796550558
+  },
+  {
+   "address": "31Z4zcDJ1gShZNDhhQXUeT8JnMnqpH4EaJpeRhY3CH9y",
+   "realized_pnl_sol": 17.658198,
+   "realized_pnl_usd": 1060.71,
+   "win_rate": 0.6279,
+   "round_trips": 43,
+   "swaps": 162,
+   "buy_count": 89,
+   "sell_count": 73,
+   "top_tokens": [
+    "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg",
+    "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
+    "H8WTvo3ZXSYHJAcYqzCforbG8coR1FDAX2kHFfqHBAGS"
+   ],
+   "last_active_unix": 1796545254
+  },
+  {
+   "address": "Eg1BKTE6tw8CrdF5UApjEW3phWyhLaJJJeMPRvforyrB",
+   "realized_pnl_sol": 16.453516,
+   "realized_pnl_usd": 988.35,
+   "win_rate": 0.6125,
+   "round_trips": 80,
+   "swaps": 450,
+   "buy_count": 109,
+   "sell_count": 274,
+   "top_tokens": [
+    "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+    "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
+    "H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS"
+   ],
+   "last_active_unix": 1796542232
+  },
+  {
+   "address": "GVEECFdx2LfpXn3EoEwnn8zhoCK23ova9RYo3hDbfYRs",
+   "realized_pnl_sol": 11.721105,
+   "realized_pnl_usd": 704.08,
+   "win_rate": 0.5631,
+   "round_trips": 103,
+   "swaps": 450,
+   "buy_count": 213,
+   "sell_count": 156,
+   "top_tokens": [
+    "Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump",
+    "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+    "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta"
+   ],
+   "last_active_unix": 1796388441
+  },
+  {
+   "address": "8z6echJSuERDuoqNwkEbQQ2XU2Kv7uv4S7AN9yZz5X3Z",
+   "realized_pnl_sol": 10.309724,
+   "realized_pnl_usd": 619.29,
+   "win_rate": 0.6667,
+   "round_trips": 21,
+   "swaps": 429,
+   "buy_count": 230,
+   "sell_count": 87,
+   "top_tokens": [
+    "3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f",
+    "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+    "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump"
+   ],
+   "last_active_unix": 1796549282
+  },
+  {
+   "address": "71b47YXnxaddQxSz33JjJUhbNr3CKUKXtxVWvF2BiKfq",
+   "realized_pnl_sol": 7.345085,
+   "realized_pnl_usd": 441.21,
+   "win_rate": 0.7778,
+   "round_trips": 9,
+   "swaps": 48,
+   "buy_count": 26,
+   "sell_count": 18,
+   "top_tokens": [
+    "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+    "EG7VdiyunkAypzemjTuYEjkfZUWfwTnrLBTFPxSURxJY",
+    "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp"
+   ],
+   "last_active_unix": 1796555025
+  },
+  {
+   "address": "HHK3Q5jwNsUgFw9Mao6NtiA9Yfdw19UyBCop1QzfM7r5",
+   "realized_pnl_sol": 6.693279,
+   "realized_pnl_usd": 402.06,
+   "win_rate": 0.6233,
+   "round_trips": 146,
+   "swaps": 403,
+   "buy_count": 225,
+   "sell_count": 182,
+   "top_tokens": [
+    "DffdPtAKvnP91k9Ct6QvZ8TwVvWbJ6CxRtGNGNh9pump",
+    "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg"
+   ],
+   "last_active_unix": 1796473311
+  },
+  {
+   "address": "D1aDZDVXJ1sakUevj1ckN96VK69WUWvhXPbpJwVN9F25",
+   "realized_pnl_sol": 6.611851,
+   "realized_pnl_usd": 397.17,
+   "win_rate": 0.5574,
+   "round_trips": 61,
+   "swaps": 315,
+   "buy_count": 88,
+   "sell_count": 133,
+   "top_tokens": [
+    "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
+    "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5"
+   ],
+   "last_active_unix": 1796551704
+  },
+  {
+   "address": "DCMwYK2SW1n8ndHHLre3rVuCZoqSzGoj72s2tpHzeRr4",
+   "realized_pnl_sol": 5.781025,
+   "realized_pnl_usd": 347.26,
+   "win_rate": 0.6071,
+   "round_trips": 28,
+   "swaps": 95,
+   "buy_count": 35,
+   "sell_count": 43,
+   "top_tokens": [
+    "7ymF66Z6VhgNiwadtVhjTtT6U7iQRpSxeiRrhfufhigh",
+    "HAsTKXYvv65zM7J6Cu5o5PcZsiKMQYo5oz4WPjgqwP6k",
+    "FairDR2UmRqHxsVPdPcetePCjFaDqVYv3oQX9fcQTpTg"
+   ],
+   "last_active_unix": 1796476248
+  },
+  {
+   "address": "93mHHYnW8JtSvxkj5nx6x3knNE9E6Qir9yQVPjXqBYU",
+   "realized_pnl_sol": 5.231971,
+   "realized_pnl_usd": 314.28,
+   "win_rate": 0.6308,
+   "round_trips": 65,
+   "swaps": 311,
+   "buy_count": 89,
+   "sell_count": 127,
+   "top_tokens": [
+    "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+    "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring"
+   ],
+   "last_active_unix": 1796551999
+  },
+  {
+   "address": "433zkVLNg93HaYY1YkqYvjUv3MVjddmUfqTXUDGcTYoV",
+   "realized_pnl_sol": 3.467326,
+   "realized_pnl_usd": 208.28,
+   "win_rate": 1.0,
+   "round_trips": 6,
+   "swaps": 406,
+   "buy_count": 299,
+   "sell_count": 11,
+   "top_tokens": [
+    "HgcxVs6kJhPAaGqnPNGaa7zYgNT49hJrLufiqcNMuYZT",
+    "72yxYmhLgDGwdyi2b9GjDynBB6VuG3kDxNKqDbzXh5bi",
+    "A4zQMT7ZFC2mM8fZDDQEqCs5bLFifA9XhDAJtHc3Lzbm"
+   ],
+   "last_active_unix": 1796526011
+  },
+  {
+   "address": "5aXyfXziV7XeTXyiQbS5rfXn8FoJTHMWj3AUTuvYm3C5",
+   "realized_pnl_sol": 3.290606,
+   "realized_pnl_usd": 197.66,
+   "win_rate": 0.6466,
+   "round_trips": 116,
+   "swaps": 437,
+   "buy_count": 143,
+   "sell_count": 206,
+   "top_tokens": [
+    "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump",
+    "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump"
+   ],
+   "last_active_unix": 1796551797
+  },
+  {
+   "address": "HDwdjANGnR2eWU6e6bfGD5MhxwpQNWBdDXouSVgALwoL",
+   "realized_pnl_sol": 3.092482,
+   "realized_pnl_usd": 185.76,
+   "win_rate": 0.5676,
+   "round_trips": 111,
+   "swaps": 447,
+   "buy_count": 143,
+   "sell_count": 182,
+   "top_tokens": [
+    "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
+    "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump"
+   ],
+   "last_active_unix": 1796560480
+  },
+  {
+   "address": "81AZX2s4dvECQFVRAouostoELu655ASmopvhRejT3LWV",
+   "realized_pnl_sol": 2.801867,
+   "realized_pnl_usd": 168.31,
+   "win_rate": 0.7812,
+   "round_trips": 32,
+   "swaps": 450,
+   "buy_count": 331,
+   "sell_count": 109,
+   "top_tokens": [
+    "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+    "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+    "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt"
+   ],
+   "last_active_unix": 1796524966
+  }
+ ]
+}

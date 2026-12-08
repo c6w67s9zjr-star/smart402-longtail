@@ -1,0 +1,6 @@
+# Secrets — never commit. (.env.example, with empty values, is the
+# only env file that may be published.)
+.env
+
+# Build output
+target/

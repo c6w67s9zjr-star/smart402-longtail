@@ -1,0 +1,2758 @@
+{
+  "POST /api/smart-money-feed": {
+    "status": 402,
+    "body": {
+      "accepts": [
+        {
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "description": "Smart402 smart-money feed — the most recent significant swaps by a curated set of proven profitable Solana wallets (data-driven curation, published method), merged newest-first with each wallet's score. $0.02 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "20000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "base",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/smart-money-feed",
+          "scheme": "exact"
+        },
+        {
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "description": "Smart402 smart-money feed — the most recent significant swaps by a curated set of proven profitable Solana wallets (data-driven curation, published method), merged newest-first with each wallet's score. $0.01 USDC per call.",
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "solana",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "resource": "https://127.0.0.1:4199/api/smart-money-feed",
+          "scheme": "exact"
+        },
+        {
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "description": "Smart402 smart-money feed — the most recent significant swaps by a curated set of proven profitable Solana wallets (data-driven curation, published method), merged newest-first with each wallet's score. $0.01 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "polygon",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/smart-money-feed",
+          "scheme": "exact"
+        }
+      ],
+      "error": "X-PAYMENT header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "properties": {
+                  "limit": {
+                    "description": "Max feed entries to return (default 25).",
+                    "maximum": 50,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "minUsd": {
+                    "description": "Minimum trade size in USD to include (default 100).",
+                    "minimum": 0,
+                    "type": "number"
+                  }
+                },
+                "type": "object"
+              },
+              "method": "POST",
+              "queryParams": {
+                "properties": {
+                  "limit": {
+                    "description": "Max feed entries to return (default 25).",
+                    "maximum": 50,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "minUsd": {
+                    "description": "Minimum trade size in USD to include (default 100).",
+                    "minimum": 0,
+                    "type": "number"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "output": {
+              "example": {
+                "curationSnapshotAt": "2026-12-06T00:00:00Z",
+                "demo": false,
+                "feed": [
+                  {
+                    "side": "buy",
+                    "signature": "4Nd1mPz…",
+                    "solAmount": 2.41,
+                    "symbol": "BONK",
+                    "timestamp": 1796600000,
+                    "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+                    "tokenAmount": 12500000,
+                    "usdAmount": 482.1,
+                    "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                    "walletScore": 78.5
+                  }
+                ],
+                "method": "Each curated wallet's 15 most recent swaps, priced trades only (SOL or USD-stable leg), filtered at the minUsd floor, merged newest-first.",
+                "minUsd": 100,
+                "paidVia": "x402",
+                "returned": 1,
+                "solPriceUsd": 200.1,
+                "walletsServed": 24,
+                "walletsTracked": 24
+              },
+              "type": "json"
+            }
+          },
+          "resource": {
+            "serviceName": "Smart402",
+            "tags": [
+              "smart-money",
+              "solana",
+              "wallet-pnl",
+              "onchain-data",
+              "trading-signals"
+            ]
+          }
+        }
+      },
+      "x402Version": 1
+    },
+    "v2": {
+      "accepts": [
+        {
+          "amount": "20000",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:8453",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "maxTimeoutSeconds": 60,
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:137",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        }
+      ],
+      "error": "PAYMENT-SIGNATURE header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "limit": 25,
+                "minUsd": 100
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "limit": "25",
+                "minUsd": "100"
+              },
+              "type": "http"
+            },
+            "output": {
+              "example": {
+                "curationSnapshotAt": "2026-12-06T00:00:00Z",
+                "demo": false,
+                "feed": [
+                  {
+                    "side": "buy",
+                    "signature": "4Nd1mPz…",
+                    "solAmount": 2.41,
+                    "symbol": "BONK",
+                    "timestamp": 1796600000,
+                    "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+                    "tokenAmount": 12500000,
+                    "usdAmount": 482.1,
+                    "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                    "walletScore": 78.5
+                  }
+                ],
+                "method": "Each curated wallet's 15 most recent swaps, priced trades only (SOL or USD-stable leg), filtered at the minUsd floor, merged newest-first.",
+                "minUsd": 100,
+                "paidVia": "x402",
+                "returned": 1,
+                "solPriceUsd": 200.1,
+                "walletsServed": 24,
+                "walletsTracked": 24
+              },
+              "type": "json"
+            }
+          },
+          "schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "input": {
+                "additionalProperties": false,
+                "properties": {
+                  "body": {
+                    "type": "object"
+                  },
+                  "bodyType": {
+                    "enum": [
+                      "json",
+                      "form-data",
+                      "text"
+                    ],
+                    "type": "string"
+                  },
+                  "headers": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "method": {
+                    "enum": [
+                      "POST",
+                      "PUT",
+                      "PATCH"
+                    ],
+                    "type": "string"
+                  },
+                  "queryParams": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "type": {
+                    "const": "http",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type",
+                  "method",
+                  "bodyType",
+                  "body"
+                ],
+                "type": "object"
+              },
+              "output": {
+                "properties": {
+                  "example": {
+                    "type": "object"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "input"
+            ],
+            "type": "object"
+          }
+        }
+      },
+      "resource": {
+        "description": "Smart402 smart-money feed — the most recent significant swaps by a curated set of proven profitable Solana wallets (data-driven curation, published method), merged newest-first with each wallet's score. Pay per call in USDC via x402.",
+        "mimeType": "application/json",
+        "serviceName": "Smart402",
+        "tags": [
+          "smart-money",
+          "solana",
+          "wallet-pnl",
+          "onchain-data",
+          "trading-signals"
+        ],
+        "url": "https://127.0.0.1:4199/api/smart-money-feed"
+      },
+      "x402Version": 2
+    }
+  },
+  "GET /api/smart-money-feed": {
+    "status": 402,
+    "body": {
+      "accepts": [
+        {
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "description": "Smart402 smart-money feed — the most recent significant swaps by a curated set of proven profitable Solana wallets (data-driven curation, published method), merged newest-first with each wallet's score. $0.02 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "20000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "base",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/smart-money-feed",
+          "scheme": "exact"
+        },
+        {
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "description": "Smart402 smart-money feed — the most recent significant swaps by a curated set of proven profitable Solana wallets (data-driven curation, published method), merged newest-first with each wallet's score. $0.01 USDC per call.",
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "solana",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "resource": "https://127.0.0.1:4199/api/smart-money-feed",
+          "scheme": "exact"
+        },
+        {
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "description": "Smart402 smart-money feed — the most recent significant swaps by a curated set of proven profitable Solana wallets (data-driven curation, published method), merged newest-first with each wallet's score. $0.01 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "polygon",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "limit": {
+                  "description": "Max feed entries to return (default 25).",
+                  "maximum": 50,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "minUsd": {
+                  "description": "Minimum trade size in USD to include (default 100).",
+                  "minimum": 0,
+                  "type": "number"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/smart-money-feed",
+          "scheme": "exact"
+        }
+      ],
+      "error": "X-PAYMENT header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "properties": {
+                  "limit": {
+                    "description": "Max feed entries to return (default 25).",
+                    "maximum": 50,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "minUsd": {
+                    "description": "Minimum trade size in USD to include (default 100).",
+                    "minimum": 0,
+                    "type": "number"
+                  }
+                },
+                "type": "object"
+              },
+              "method": "POST",
+              "queryParams": {
+                "properties": {
+                  "limit": {
+                    "description": "Max feed entries to return (default 25).",
+                    "maximum": 50,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "minUsd": {
+                    "description": "Minimum trade size in USD to include (default 100).",
+                    "minimum": 0,
+                    "type": "number"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "output": {
+              "example": {
+                "curationSnapshotAt": "2026-12-06T00:00:00Z",
+                "demo": false,
+                "feed": [
+                  {
+                    "side": "buy",
+                    "signature": "4Nd1mPz…",
+                    "solAmount": 2.41,
+                    "symbol": "BONK",
+                    "timestamp": 1796600000,
+                    "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+                    "tokenAmount": 12500000,
+                    "usdAmount": 482.1,
+                    "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                    "walletScore": 78.5
+                  }
+                ],
+                "method": "Each curated wallet's 15 most recent swaps, priced trades only (SOL or USD-stable leg), filtered at the minUsd floor, merged newest-first.",
+                "minUsd": 100,
+                "paidVia": "x402",
+                "returned": 1,
+                "solPriceUsd": 200.1,
+                "walletsServed": 24,
+                "walletsTracked": 24
+              },
+              "type": "json"
+            }
+          },
+          "resource": {
+            "serviceName": "Smart402",
+            "tags": [
+              "smart-money",
+              "solana",
+              "wallet-pnl",
+              "onchain-data",
+              "trading-signals"
+            ]
+          }
+        }
+      },
+      "x402Version": 1
+    },
+    "v2": {
+      "accepts": [
+        {
+          "amount": "20000",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:8453",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "maxTimeoutSeconds": 60,
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:137",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        }
+      ],
+      "error": "PAYMENT-SIGNATURE header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "limit": 25,
+                "minUsd": 100
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "limit": "25",
+                "minUsd": "100"
+              },
+              "type": "http"
+            },
+            "output": {
+              "example": {
+                "curationSnapshotAt": "2026-12-06T00:00:00Z",
+                "demo": false,
+                "feed": [
+                  {
+                    "side": "buy",
+                    "signature": "4Nd1mPz…",
+                    "solAmount": 2.41,
+                    "symbol": "BONK",
+                    "timestamp": 1796600000,
+                    "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+                    "tokenAmount": 12500000,
+                    "usdAmount": 482.1,
+                    "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                    "walletScore": 78.5
+                  }
+                ],
+                "method": "Each curated wallet's 15 most recent swaps, priced trades only (SOL or USD-stable leg), filtered at the minUsd floor, merged newest-first.",
+                "minUsd": 100,
+                "paidVia": "x402",
+                "returned": 1,
+                "solPriceUsd": 200.1,
+                "walletsServed": 24,
+                "walletsTracked": 24
+              },
+              "type": "json"
+            }
+          },
+          "schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "input": {
+                "additionalProperties": false,
+                "properties": {
+                  "body": {
+                    "type": "object"
+                  },
+                  "bodyType": {
+                    "enum": [
+                      "json",
+                      "form-data",
+                      "text"
+                    ],
+                    "type": "string"
+                  },
+                  "headers": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "method": {
+                    "enum": [
+                      "POST",
+                      "PUT",
+                      "PATCH"
+                    ],
+                    "type": "string"
+                  },
+                  "queryParams": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "type": {
+                    "const": "http",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type",
+                  "method",
+                  "bodyType",
+                  "body"
+                ],
+                "type": "object"
+              },
+              "output": {
+                "properties": {
+                  "example": {
+                    "type": "object"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "input"
+            ],
+            "type": "object"
+          }
+        }
+      },
+      "resource": {
+        "description": "Smart402 smart-money feed — the most recent significant swaps by a curated set of proven profitable Solana wallets (data-driven curation, published method), merged newest-first with each wallet's score. Pay per call in USDC via x402.",
+        "mimeType": "application/json",
+        "serviceName": "Smart402",
+        "tags": [
+          "smart-money",
+          "solana",
+          "wallet-pnl",
+          "onchain-data",
+          "trading-signals"
+        ],
+        "url": "https://127.0.0.1:4199/api/smart-money-feed"
+      },
+      "x402Version": 2
+    }
+  },
+  "POST /api/wallet-score": {
+    "status": 402,
+    "body": {
+      "accepts": [
+        {
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "description": "Smart402 wallet score — realized PnL, win rate over closed round-trips and a documented 0-100 score for any Solana wallet, computed live from its most recent swaps with average-cost accounting, plus open positions with known cost basis. $0.02 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "20000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "base",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/wallet-score",
+          "scheme": "exact"
+        },
+        {
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "description": "Smart402 wallet score — realized PnL, win rate over closed round-trips and a documented 0-100 score for any Solana wallet, computed live from its most recent swaps with average-cost accounting, plus open positions with known cost basis. $0.01 USDC per call.",
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "solana",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "resource": "https://127.0.0.1:4199/api/wallet-score",
+          "scheme": "exact"
+        },
+        {
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "description": "Smart402 wallet score — realized PnL, win rate over closed round-trips and a documented 0-100 score for any Solana wallet, computed live from its most recent swaps with average-cost accounting, plus open positions with known cost basis. $0.01 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "polygon",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/wallet-score",
+          "scheme": "exact"
+        }
+      ],
+      "error": "X-PAYMENT header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "properties": {
+                  "wallet": {
+                    "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "wallet"
+                ],
+                "type": "object"
+              },
+              "method": "POST",
+              "queryParams": {
+                "properties": {
+                  "wallet": {
+                    "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "wallet"
+                ],
+                "type": "object"
+              }
+            },
+            "output": {
+              "example": {
+                "buys": 45,
+                "closedRoundTrips": 25,
+                "demo": false,
+                "firstActiveUnix": 1794000000,
+                "lastActiveUnix": 1796600000,
+                "openPositions": [],
+                "paidVia": "x402",
+                "pricedTrades": 87,
+                "realizedPnlSol": 23.418,
+                "realizedPnlUsd": 4688.2,
+                "score": 74.3,
+                "sells": 42,
+                "solPriceUsd": 200.1,
+                "topTokensByRealizedPnl": [],
+                "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                "winRate": 0.68,
+                "windowSwaps": 100
+              },
+              "type": "json"
+            }
+          },
+          "resource": {
+            "serviceName": "Smart402",
+            "tags": [
+              "smart-money",
+              "solana",
+              "wallet-pnl",
+              "onchain-data",
+              "trading-signals"
+            ]
+          }
+        }
+      },
+      "x402Version": 1
+    },
+    "v2": {
+      "accepts": [
+        {
+          "amount": "20000",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:8453",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "maxTimeoutSeconds": 60,
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:137",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        }
+      ],
+      "error": "PAYMENT-SIGNATURE header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin"
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin"
+              },
+              "type": "http"
+            },
+            "output": {
+              "example": {
+                "buys": 45,
+                "closedRoundTrips": 25,
+                "demo": false,
+                "firstActiveUnix": 1794000000,
+                "lastActiveUnix": 1796600000,
+                "openPositions": [],
+                "paidVia": "x402",
+                "pricedTrades": 87,
+                "realizedPnlSol": 23.418,
+                "realizedPnlUsd": 4688.2,
+                "score": 74.3,
+                "sells": 42,
+                "solPriceUsd": 200.1,
+                "topTokensByRealizedPnl": [],
+                "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                "winRate": 0.68,
+                "windowSwaps": 100
+              },
+              "type": "json"
+            }
+          },
+          "schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "input": {
+                "additionalProperties": false,
+                "properties": {
+                  "body": {
+                    "type": "object"
+                  },
+                  "bodyType": {
+                    "enum": [
+                      "json",
+                      "form-data",
+                      "text"
+                    ],
+                    "type": "string"
+                  },
+                  "headers": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "method": {
+                    "enum": [
+                      "POST",
+                      "PUT",
+                      "PATCH"
+                    ],
+                    "type": "string"
+                  },
+                  "queryParams": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "type": {
+                    "const": "http",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type",
+                  "method",
+                  "bodyType",
+                  "body"
+                ],
+                "type": "object"
+              },
+              "output": {
+                "properties": {
+                  "example": {
+                    "type": "object"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "input"
+            ],
+            "type": "object"
+          }
+        }
+      },
+      "resource": {
+        "description": "Smart402 wallet score — realized PnL, win rate over closed round-trips and a documented 0-100 score for any Solana wallet, computed live from its most recent swaps with average-cost accounting, plus open positions with known cost basis. Pay per call in USDC via x402.",
+        "mimeType": "application/json",
+        "serviceName": "Smart402",
+        "tags": [
+          "smart-money",
+          "solana",
+          "wallet-pnl",
+          "onchain-data",
+          "trading-signals"
+        ],
+        "url": "https://127.0.0.1:4199/api/wallet-score"
+      },
+      "x402Version": 2
+    }
+  },
+  "GET /api/wallet-score": {
+    "status": 402,
+    "body": {
+      "accepts": [
+        {
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "description": "Smart402 wallet score — realized PnL, win rate over closed round-trips and a documented 0-100 score for any Solana wallet, computed live from its most recent swaps with average-cost accounting, plus open positions with known cost basis. $0.02 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "20000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "base",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/wallet-score",
+          "scheme": "exact"
+        },
+        {
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "description": "Smart402 wallet score — realized PnL, win rate over closed round-trips and a documented 0-100 score for any Solana wallet, computed live from its most recent swaps with average-cost accounting, plus open positions with known cost basis. $0.01 USDC per call.",
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "solana",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "resource": "https://127.0.0.1:4199/api/wallet-score",
+          "scheme": "exact"
+        },
+        {
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "description": "Smart402 wallet score — realized PnL, win rate over closed round-trips and a documented 0-100 score for any Solana wallet, computed live from its most recent swaps with average-cost accounting, plus open positions with known cost basis. $0.01 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "polygon",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "wallet": {
+                  "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/wallet-score",
+          "scheme": "exact"
+        }
+      ],
+      "error": "X-PAYMENT header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "properties": {
+                  "wallet": {
+                    "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "wallet"
+                ],
+                "type": "object"
+              },
+              "method": "POST",
+              "queryParams": {
+                "properties": {
+                  "wallet": {
+                    "description": "Wallet to score: a Solana wallet address (base58, 32-byte public key).",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "wallet"
+                ],
+                "type": "object"
+              }
+            },
+            "output": {
+              "example": {
+                "buys": 45,
+                "closedRoundTrips": 25,
+                "demo": false,
+                "firstActiveUnix": 1794000000,
+                "lastActiveUnix": 1796600000,
+                "openPositions": [],
+                "paidVia": "x402",
+                "pricedTrades": 87,
+                "realizedPnlSol": 23.418,
+                "realizedPnlUsd": 4688.2,
+                "score": 74.3,
+                "sells": 42,
+                "solPriceUsd": 200.1,
+                "topTokensByRealizedPnl": [],
+                "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                "winRate": 0.68,
+                "windowSwaps": 100
+              },
+              "type": "json"
+            }
+          },
+          "resource": {
+            "serviceName": "Smart402",
+            "tags": [
+              "smart-money",
+              "solana",
+              "wallet-pnl",
+              "onchain-data",
+              "trading-signals"
+            ]
+          }
+        }
+      },
+      "x402Version": 1
+    },
+    "v2": {
+      "accepts": [
+        {
+          "amount": "20000",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:8453",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "maxTimeoutSeconds": 60,
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:137",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        }
+      ],
+      "error": "PAYMENT-SIGNATURE header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin"
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin"
+              },
+              "type": "http"
+            },
+            "output": {
+              "example": {
+                "buys": 45,
+                "closedRoundTrips": 25,
+                "demo": false,
+                "firstActiveUnix": 1794000000,
+                "lastActiveUnix": 1796600000,
+                "openPositions": [],
+                "paidVia": "x402",
+                "pricedTrades": 87,
+                "realizedPnlSol": 23.418,
+                "realizedPnlUsd": 4688.2,
+                "score": 74.3,
+                "sells": 42,
+                "solPriceUsd": 200.1,
+                "topTokensByRealizedPnl": [],
+                "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                "winRate": 0.68,
+                "windowSwaps": 100
+              },
+              "type": "json"
+            }
+          },
+          "schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "input": {
+                "additionalProperties": false,
+                "properties": {
+                  "body": {
+                    "type": "object"
+                  },
+                  "bodyType": {
+                    "enum": [
+                      "json",
+                      "form-data",
+                      "text"
+                    ],
+                    "type": "string"
+                  },
+                  "headers": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "method": {
+                    "enum": [
+                      "POST",
+                      "PUT",
+                      "PATCH"
+                    ],
+                    "type": "string"
+                  },
+                  "queryParams": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "type": {
+                    "const": "http",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type",
+                  "method",
+                  "bodyType",
+                  "body"
+                ],
+                "type": "object"
+              },
+              "output": {
+                "properties": {
+                  "example": {
+                    "type": "object"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "input"
+            ],
+            "type": "object"
+          }
+        }
+      },
+      "resource": {
+        "description": "Smart402 wallet score — realized PnL, win rate over closed round-trips and a documented 0-100 score for any Solana wallet, computed live from its most recent swaps with average-cost accounting, plus open positions with known cost basis. Pay per call in USDC via x402.",
+        "mimeType": "application/json",
+        "serviceName": "Smart402",
+        "tags": [
+          "smart-money",
+          "solana",
+          "wallet-pnl",
+          "onchain-data",
+          "trading-signals"
+        ],
+        "url": "https://127.0.0.1:4199/api/wallet-score"
+      },
+      "x402Version": 2
+    }
+  },
+  "POST /api/token-smart-money": {
+    "status": 402,
+    "body": {
+      "accepts": [
+        {
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "description": "Smart402 token smart-money view — aggregate buys/sells and live holdings of the curated profitable-wallet set for one Solana token, with a per-wallet breakdown. $0.02 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "20000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "base",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/token-smart-money",
+          "scheme": "exact"
+        },
+        {
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "description": "Smart402 token smart-money view — aggregate buys/sells and live holdings of the curated profitable-wallet set for one Solana token, with a per-wallet breakdown. $0.01 USDC per call.",
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "solana",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "resource": "https://127.0.0.1:4199/api/token-smart-money",
+          "scheme": "exact"
+        },
+        {
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "description": "Smart402 token smart-money view — aggregate buys/sells and live holdings of the curated profitable-wallet set for one Solana token, with a per-wallet breakdown. $0.01 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "polygon",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/token-smart-money",
+          "scheme": "exact"
+        }
+      ],
+      "error": "X-PAYMENT header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "properties": {
+                  "token": {
+                    "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "token"
+                ],
+                "type": "object"
+              },
+              "method": "POST",
+              "queryParams": {
+                "properties": {
+                  "token": {
+                    "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "token"
+                ],
+                "type": "object"
+              }
+            },
+            "output": {
+              "example": {
+                "aggregate": {
+                  "buySol": 12.4,
+                  "buys": 5,
+                  "netSol": 10.4,
+                  "netUsd": 2081.04,
+                  "sellSol": 2,
+                  "sells": 1
+                },
+                "demo": false,
+                "holdersAmongCurated": 2,
+                "paidVia": "x402",
+                "priceUsd": 0.00003859,
+                "symbol": "BONK",
+                "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+                "wallets": [],
+                "walletsActive": 3,
+                "walletsTracked": 24
+              },
+              "type": "json"
+            }
+          },
+          "resource": {
+            "serviceName": "Smart402",
+            "tags": [
+              "smart-money",
+              "solana",
+              "wallet-pnl",
+              "onchain-data",
+              "trading-signals"
+            ]
+          }
+        }
+      },
+      "x402Version": 1
+    },
+    "v2": {
+      "accepts": [
+        {
+          "amount": "20000",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:8453",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "maxTimeoutSeconds": 60,
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:137",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        }
+      ],
+      "error": "PAYMENT-SIGNATURE header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+              },
+              "type": "http"
+            },
+            "output": {
+              "example": {
+                "aggregate": {
+                  "buySol": 12.4,
+                  "buys": 5,
+                  "netSol": 10.4,
+                  "netUsd": 2081.04,
+                  "sellSol": 2,
+                  "sells": 1
+                },
+                "demo": false,
+                "holdersAmongCurated": 2,
+                "paidVia": "x402",
+                "priceUsd": 0.00003859,
+                "symbol": "BONK",
+                "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+                "wallets": [],
+                "walletsActive": 3,
+                "walletsTracked": 24
+              },
+              "type": "json"
+            }
+          },
+          "schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "input": {
+                "additionalProperties": false,
+                "properties": {
+                  "body": {
+                    "type": "object"
+                  },
+                  "bodyType": {
+                    "enum": [
+                      "json",
+                      "form-data",
+                      "text"
+                    ],
+                    "type": "string"
+                  },
+                  "headers": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "method": {
+                    "enum": [
+                      "POST",
+                      "PUT",
+                      "PATCH"
+                    ],
+                    "type": "string"
+                  },
+                  "queryParams": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "type": {
+                    "const": "http",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type",
+                  "method",
+                  "bodyType",
+                  "body"
+                ],
+                "type": "object"
+              },
+              "output": {
+                "properties": {
+                  "example": {
+                    "type": "object"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "input"
+            ],
+            "type": "object"
+          }
+        }
+      },
+      "resource": {
+        "description": "Smart402 token smart-money view — aggregate buys/sells and live holdings of the curated profitable-wallet set for one Solana token, with a per-wallet breakdown. Pay per call in USDC via x402.",
+        "mimeType": "application/json",
+        "serviceName": "Smart402",
+        "tags": [
+          "smart-money",
+          "solana",
+          "wallet-pnl",
+          "onchain-data",
+          "trading-signals"
+        ],
+        "url": "https://127.0.0.1:4199/api/token-smart-money"
+      },
+      "x402Version": 2
+    }
+  },
+  "GET /api/token-smart-money": {
+    "status": 402,
+    "body": {
+      "accepts": [
+        {
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "description": "Smart402 token smart-money view — aggregate buys/sells and live holdings of the curated profitable-wallet set for one Solana token, with a per-wallet breakdown. $0.02 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "20000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "base",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/token-smart-money",
+          "scheme": "exact"
+        },
+        {
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "description": "Smart402 token smart-money view — aggregate buys/sells and live holdings of the curated profitable-wallet set for one Solana token, with a per-wallet breakdown. $0.01 USDC per call.",
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "solana",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "resource": "https://127.0.0.1:4199/api/token-smart-money",
+          "scheme": "exact"
+        },
+        {
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "description": "Smart402 token smart-money view — aggregate buys/sells and live holdings of the curated profitable-wallet set for one Solana token, with a per-wallet breakdown. $0.01 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "polygon",
+          "outputSchema": {
+            "input": {
+              "body": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "token": {
+                  "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                  "type": "string"
+                }
+              },
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/token-smart-money",
+          "scheme": "exact"
+        }
+      ],
+      "error": "X-PAYMENT header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "properties": {
+                  "token": {
+                    "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "token"
+                ],
+                "type": "object"
+              },
+              "method": "POST",
+              "queryParams": {
+                "properties": {
+                  "token": {
+                    "description": "Token mint: a Solana wallet address (base58, 32-byte public key).",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "token"
+                ],
+                "type": "object"
+              }
+            },
+            "output": {
+              "example": {
+                "aggregate": {
+                  "buySol": 12.4,
+                  "buys": 5,
+                  "netSol": 10.4,
+                  "netUsd": 2081.04,
+                  "sellSol": 2,
+                  "sells": 1
+                },
+                "demo": false,
+                "holdersAmongCurated": 2,
+                "paidVia": "x402",
+                "priceUsd": 0.00003859,
+                "symbol": "BONK",
+                "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+                "wallets": [],
+                "walletsActive": 3,
+                "walletsTracked": 24
+              },
+              "type": "json"
+            }
+          },
+          "resource": {
+            "serviceName": "Smart402",
+            "tags": [
+              "smart-money",
+              "solana",
+              "wallet-pnl",
+              "onchain-data",
+              "trading-signals"
+            ]
+          }
+        }
+      },
+      "x402Version": 1
+    },
+    "v2": {
+      "accepts": [
+        {
+          "amount": "20000",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:8453",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "maxTimeoutSeconds": 60,
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:137",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        }
+      ],
+      "error": "PAYMENT-SIGNATURE header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+              },
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {
+                "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+              },
+              "type": "http"
+            },
+            "output": {
+              "example": {
+                "aggregate": {
+                  "buySol": 12.4,
+                  "buys": 5,
+                  "netSol": 10.4,
+                  "netUsd": 2081.04,
+                  "sellSol": 2,
+                  "sells": 1
+                },
+                "demo": false,
+                "holdersAmongCurated": 2,
+                "paidVia": "x402",
+                "priceUsd": 0.00003859,
+                "symbol": "BONK",
+                "token": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+                "wallets": [],
+                "walletsActive": 3,
+                "walletsTracked": 24
+              },
+              "type": "json"
+            }
+          },
+          "schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "input": {
+                "additionalProperties": false,
+                "properties": {
+                  "body": {
+                    "type": "object"
+                  },
+                  "bodyType": {
+                    "enum": [
+                      "json",
+                      "form-data",
+                      "text"
+                    ],
+                    "type": "string"
+                  },
+                  "headers": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "method": {
+                    "enum": [
+                      "POST",
+                      "PUT",
+                      "PATCH"
+                    ],
+                    "type": "string"
+                  },
+                  "queryParams": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "type": {
+                    "const": "http",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type",
+                  "method",
+                  "bodyType",
+                  "body"
+                ],
+                "type": "object"
+              },
+              "output": {
+                "properties": {
+                  "example": {
+                    "type": "object"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "input"
+            ],
+            "type": "object"
+          }
+        }
+      },
+      "resource": {
+        "description": "Smart402 token smart-money view — aggregate buys/sells and live holdings of the curated profitable-wallet set for one Solana token, with a per-wallet breakdown. Pay per call in USDC via x402.",
+        "mimeType": "application/json",
+        "serviceName": "Smart402",
+        "tags": [
+          "smart-money",
+          "solana",
+          "wallet-pnl",
+          "onchain-data",
+          "trading-signals"
+        ],
+        "url": "https://127.0.0.1:4199/api/token-smart-money"
+      },
+      "x402Version": 2
+    }
+  },
+  "POST /api/smart-wallets": {
+    "status": 402,
+    "body": {
+      "accepts": [
+        {
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "description": "Smart402 smart-wallet leaderboard — the full curated set of proven profitable Solana wallets with snapshot scores, realized PnL and win rates (the set behind the feed and the token view). Snapshot data; carries the free trial. $0.02 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "20000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "base",
+          "outputSchema": {
+            "input": {
+              "body": {},
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {},
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/smart-wallets",
+          "scheme": "exact"
+        },
+        {
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "description": "Smart402 smart-wallet leaderboard — the full curated set of proven profitable Solana wallets with snapshot scores, realized PnL and win rates (the set behind the feed and the token view). Snapshot data; carries the free trial. $0.01 USDC per call.",
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "solana",
+          "outputSchema": {
+            "input": {
+              "body": {},
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {},
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "resource": "https://127.0.0.1:4199/api/smart-wallets",
+          "scheme": "exact"
+        },
+        {
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "description": "Smart402 smart-wallet leaderboard — the full curated set of proven profitable Solana wallets with snapshot scores, realized PnL and win rates (the set behind the feed and the token view). Snapshot data; carries the free trial. $0.01 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "polygon",
+          "outputSchema": {
+            "input": {
+              "body": {},
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {},
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/smart-wallets",
+          "scheme": "exact"
+        }
+      ],
+      "error": "X-PAYMENT header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "properties": {},
+                "type": "object"
+              },
+              "method": "POST",
+              "queryParams": {
+                "properties": {},
+                "type": "object"
+              }
+            },
+            "output": {
+              "example": {
+                "count": 1,
+                "demo": false,
+                "paidVia": "x402",
+                "snapshotAt": "2026-12-06T00:00:00Z",
+                "wallets": [
+                  {
+                    "closedRoundTrips": 31,
+                    "lastActiveUnix": 1796600000,
+                    "realizedPnlSol": 61.22,
+                    "realizedPnlUsd": 12250.1,
+                    "score": 78.5,
+                    "swaps": 100,
+                    "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                    "winRate": 0.71
+                  }
+                ],
+                "windowDays": 30
+              },
+              "type": "json"
+            }
+          },
+          "resource": {
+            "serviceName": "Smart402",
+            "tags": [
+              "smart-money",
+              "solana",
+              "wallet-pnl",
+              "onchain-data",
+              "trading-signals"
+            ]
+          }
+        }
+      },
+      "x402Version": 1
+    },
+    "v2": {
+      "accepts": [
+        {
+          "amount": "20000",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:8453",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "maxTimeoutSeconds": 60,
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:137",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        }
+      ],
+      "error": "PAYMENT-SIGNATURE header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {},
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {},
+              "type": "http"
+            },
+            "output": {
+              "example": {
+                "count": 1,
+                "demo": false,
+                "paidVia": "x402",
+                "snapshotAt": "2026-12-06T00:00:00Z",
+                "wallets": [
+                  {
+                    "closedRoundTrips": 31,
+                    "lastActiveUnix": 1796600000,
+                    "realizedPnlSol": 61.22,
+                    "realizedPnlUsd": 12250.1,
+                    "score": 78.5,
+                    "swaps": 100,
+                    "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                    "winRate": 0.71
+                  }
+                ],
+                "windowDays": 30
+              },
+              "type": "json"
+            }
+          },
+          "schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "input": {
+                "additionalProperties": false,
+                "properties": {
+                  "body": {
+                    "type": "object"
+                  },
+                  "bodyType": {
+                    "enum": [
+                      "json",
+                      "form-data",
+                      "text"
+                    ],
+                    "type": "string"
+                  },
+                  "headers": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "method": {
+                    "enum": [
+                      "POST",
+                      "PUT",
+                      "PATCH"
+                    ],
+                    "type": "string"
+                  },
+                  "queryParams": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "type": {
+                    "const": "http",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type",
+                  "method",
+                  "bodyType",
+                  "body"
+                ],
+                "type": "object"
+              },
+              "output": {
+                "properties": {
+                  "example": {
+                    "type": "object"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "input"
+            ],
+            "type": "object"
+          }
+        }
+      },
+      "resource": {
+        "description": "Smart402 smart-wallet leaderboard — the full curated set of proven profitable Solana wallets with snapshot scores, realized PnL and win rates (the set behind the feed and the token view). Snapshot data; carries the free trial. Pay per call in USDC via x402.",
+        "mimeType": "application/json",
+        "serviceName": "Smart402",
+        "tags": [
+          "smart-money",
+          "solana",
+          "wallet-pnl",
+          "onchain-data",
+          "trading-signals"
+        ],
+        "url": "https://127.0.0.1:4199/api/smart-wallets"
+      },
+      "x402Version": 2
+    }
+  },
+  "GET /api/smart-wallets": {
+    "status": 402,
+    "body": {
+      "accepts": [
+        {
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "description": "Smart402 smart-wallet leaderboard — the full curated set of proven profitable Solana wallets with snapshot scores, realized PnL and win rates (the set behind the feed and the token view). Snapshot data; carries the free trial. $0.02 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "20000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "base",
+          "outputSchema": {
+            "input": {
+              "body": {},
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {},
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/smart-wallets",
+          "scheme": "exact"
+        },
+        {
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "description": "Smart402 smart-wallet leaderboard — the full curated set of proven profitable Solana wallets with snapshot scores, realized PnL and win rates (the set behind the feed and the token view). Snapshot data; carries the free trial. $0.01 USDC per call.",
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "solana",
+          "outputSchema": {
+            "input": {
+              "body": {},
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {},
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "resource": "https://127.0.0.1:4199/api/smart-wallets",
+          "scheme": "exact"
+        },
+        {
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "description": "Smart402 smart-wallet leaderboard — the full curated set of proven profitable Solana wallets with snapshot scores, realized PnL and win rates (the set behind the feed and the token view). Snapshot data; carries the free trial. $0.01 USDC per call.",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxAmountRequired": "10000",
+          "maxTimeoutSeconds": 60,
+          "mimeType": "application/json",
+          "network": "polygon",
+          "outputSchema": {
+            "input": {
+              "body": {},
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {},
+              "type": "http"
+            },
+            "output": {
+              "type": "object"
+            }
+          },
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "resource": "https://127.0.0.1:4199/api/smart-wallets",
+          "scheme": "exact"
+        }
+      ],
+      "error": "X-PAYMENT header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {
+                "properties": {},
+                "type": "object"
+              },
+              "method": "POST",
+              "queryParams": {
+                "properties": {},
+                "type": "object"
+              }
+            },
+            "output": {
+              "example": {
+                "count": 1,
+                "demo": false,
+                "paidVia": "x402",
+                "snapshotAt": "2026-12-06T00:00:00Z",
+                "wallets": [
+                  {
+                    "closedRoundTrips": 31,
+                    "lastActiveUnix": 1796600000,
+                    "realizedPnlSol": 61.22,
+                    "realizedPnlUsd": 12250.1,
+                    "score": 78.5,
+                    "swaps": 100,
+                    "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                    "winRate": 0.71
+                  }
+                ],
+                "windowDays": 30
+              },
+              "type": "json"
+            }
+          },
+          "resource": {
+            "serviceName": "Smart402",
+            "tags": [
+              "smart-money",
+              "solana",
+              "wallet-pnl",
+              "onchain-data",
+              "trading-signals"
+            ]
+          }
+        }
+      },
+      "x402Version": 1
+    },
+    "v2": {
+      "accepts": [
+        {
+          "amount": "20000",
+          "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:8453",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "maxTimeoutSeconds": 60,
+          "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "payTo": "AfRirTZ1gpb8W6Vfgx8vifFTovQhTLkUq7z1s8QsfNZg",
+          "scheme": "exact"
+        },
+        {
+          "amount": "10000",
+          "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+          "extra": {
+            "name": "USD Coin",
+            "version": "2"
+          },
+          "maxTimeoutSeconds": 60,
+          "network": "eip155:137",
+          "payTo": "0x1111111111111111111111111111111111111111",
+          "scheme": "exact"
+        }
+      ],
+      "error": "PAYMENT-SIGNATURE header is required",
+      "extensions": {
+        "bazaar": {
+          "info": {
+            "input": {
+              "body": {},
+              "bodyType": "json",
+              "method": "POST",
+              "queryParams": {},
+              "type": "http"
+            },
+            "output": {
+              "example": {
+                "count": 1,
+                "demo": false,
+                "paidVia": "x402",
+                "snapshotAt": "2026-12-06T00:00:00Z",
+                "wallets": [
+                  {
+                    "closedRoundTrips": 31,
+                    "lastActiveUnix": 1796600000,
+                    "realizedPnlSol": 61.22,
+                    "realizedPnlUsd": 12250.1,
+                    "score": 78.5,
+                    "swaps": 100,
+                    "wallet": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+                    "winRate": 0.71
+                  }
+                ],
+                "windowDays": 30
+              },
+              "type": "json"
+            }
+          },
+          "schema": {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "input": {
+                "additionalProperties": false,
+                "properties": {
+                  "body": {
+                    "type": "object"
+                  },
+                  "bodyType": {
+                    "enum": [
+                      "json",
+                      "form-data",
+                      "text"
+                    ],
+                    "type": "string"
+                  },
+                  "headers": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "method": {
+                    "enum": [
+                      "POST",
+                      "PUT",
+                      "PATCH"
+                    ],
+                    "type": "string"
+                  },
+                  "queryParams": {
+                    "additionalProperties": {
+                      "type": "string"
+                    },
+                    "type": "object"
+                  },
+                  "type": {
+                    "const": "http",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type",
+                  "method",
+                  "bodyType",
+                  "body"
+                ],
+                "type": "object"
+              },
+              "output": {
+                "properties": {
+                  "example": {
+                    "type": "object"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "type": "object"
+              }
+            },
+            "required": [
+              "input"
+            ],
+            "type": "object"
+          }
+        }
+      },
+      "resource": {
+        "description": "Smart402 smart-wallet leaderboard — the full curated set of proven profitable Solana wallets with snapshot scores, realized PnL and win rates (the set behind the feed and the token view). Snapshot data; carries the free trial. Pay per call in USDC via x402.",
+        "mimeType": "application/json",
+        "serviceName": "Smart402",
+        "tags": [
+          "smart-money",
+          "solana",
+          "wallet-pnl",
+          "onchain-data",
+          "trading-signals"
+        ],
+        "url": "https://127.0.0.1:4199/api/smart-wallets"
+      },
+      "x402Version": 2
+    }
+  }
+}
